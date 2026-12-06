@@ -2,9 +2,9 @@
 #define ZMK_BASE_LAYER(name, LT, RT, LM, RM, LB, RB, LH, RH)                   \
     ZMK_LAYER(                                                                 \
         name,                                                                  \
-        &gresc          LT RT    &de_ae                                        \
-        &kp TAB         LM RM    &de_oe                                        \
-        &mo NUM         LB RB    &de_ue                                        \
+        &gresc          LT RT    &uc UC_DE_AE                                  \
+        &kp TAB         LM RM    &uc UC_DE_OE                                  \
+        &mo NUM         LB RB    &uc UC_DE_UE                                  \
         &smart_mouse    LH RH    &kp DEL                                       \
     )
 

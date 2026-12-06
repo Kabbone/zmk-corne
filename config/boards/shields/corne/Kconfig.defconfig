@@ -2,12 +2,15 @@ if SHIELD_CORNE_DONGLE
 
 # Max 16 characters in keyboard name
 config ZMK_KEYBOARD_NAME
-    default "Kabbone's Corne"
+    default "Kabbones-Corne"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
 config ZMK_USB
+    default y
+
+config ZMK_BLE
     default y
 
 config ZMK_SPLIT
@@ -16,11 +19,7 @@ config ZMK_SPLIT
 # Set this to the number of peripherals your dongle will have.
 # For a unibody, this would be 1. If you have left and right halves, set it to 2, etc.
 config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
-    default 2
-config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
-    default y
-config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
-    default y
+    default 3
 
 # Set this to ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS + your desired number of BT profiles (default is 5)
 config BT_MAX_CONN
