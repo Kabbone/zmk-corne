@@ -43,7 +43,7 @@
 
 /* Unicode input: default to Linux, switch to Windows via Sys layer. */
 &uc {
-  default-mode = <UC_MODE_LINUX_ALT>;
+  default-mode = <UC_MODE_LINUX>;
 };
 
 /* Homerow mods */
@@ -229,11 +229,11 @@ ZMK_BASE_LAYER(Nav,
 
 ZMK_BASE_LAYER(Fn,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    ___           &kp F7        &kp F8        &kp F9        &kp F10     ,   ___           &kp C_PREV    &kp C_VOL_UP  &kp C_NEXT    UC_LINUX_ALT,
+    ___           &kp F7        &kp F8        &kp F9        &kp F10     ,   ___           &kp C_PREV    &kp C_VOL_UP  &kp C_NEXT    UC_LINUX    ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     ___           &hml LALT F4  &hml LGUI F5  &hml LSHFT F6 &kp F11     ,   &kp C_MUTE    DSK_PREV      VOL_DOWN      DSK_NEXT      UC_WIN      ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    ___           &kp F1        &kp F2        &kp F3        &kp F12     ,   PIN_APP       PIN_WIN       DSK_MGR       ___           ___         ,
+    ___           &kp F1        &kp F2        &kp F3        &kp F12     ,   PIN_APP       PIN_WIN       DSK_MGR       ___           UC_LINUX_ALT,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
                                               ___           ___         ,   &kp DEL       &lt NAV C_PP
 //                                          ╰─────────────┴─────────────╯ ╰─────────────┴─────────────╯
