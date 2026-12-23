@@ -41,6 +41,11 @@
   quick-tap-ms = <QUICK_TAP_MS>;
 };
 
+/* Unicode input: default to Linux, switch to Windows via Sys layer. */
+&uc {
+  default-mode = <UC_MODE_LINUX>;
+};
+
 /* Homerow mods */
 
 #define MAKE_HRM(NAME, HOLD, TAP, TRIGGER_POS)                                 \
@@ -185,6 +190,8 @@ ZMK_MACRO(leader_sft, bindings = <&sk LSHFT &leader>;)
 #define W1        &kp LG(N1)        // move Window to Workspace 1
 #define W2        &kp LG(N2)        // move Window to Workspace 1
 #define W3        &kp LG(N3)        // move Window to Workspace 1
+#define UC_LINUX  &uc UC_SET_LINUX        // Unicode input: Linux (Ctrl+Shift+U)
+#define UC_WIN    &uc UC_SET_WIN_ALT      // Unicode input: Windows HexNumpad (requires EnableHexNumpad)
 
 /* Keymap */
 
@@ -221,9 +228,9 @@ ZMK_BASE_LAYER(Nav,
 
 ZMK_BASE_LAYER(Fn,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    ___           &kp F7        &kp F8        &kp F9        &kp F10     ,   ___           &kp C_PREV    &kp C_VOL_UP  &kp C_NEXT    ___         ,
+    ___           &kp F7        &kp F8        &kp F9        &kp F10     ,   ___           &kp C_PREV    &kp C_VOL_UP  &kp C_NEXT    UC_LINUX    ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    ___           &hml LALT F4  &hml LGUI F5  &hml LSHFT F6 &kp F11     ,   &kp C_MUTE    DSK_PREV      VOL_DOWN      DSK_NEXT      ___         ,
+    ___           &hml LALT F4  &hml LGUI F5  &hml LSHFT F6 &kp F11     ,   &kp C_MUTE    DSK_PREV      VOL_DOWN      DSK_NEXT      UC_WIN      ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
     ___           &kp F1        &kp F2        &kp F3        &kp F12     ,   PIN_APP       PIN_WIN       DSK_MGR       ___           ___         ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
